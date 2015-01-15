@@ -1,0 +1,1 @@
+Got an answer from furrtek: Pins are 40th x 300th, 50th spacing. (Beware: you need flash and chip-ID spoofing for the NGP to recognize the cart).
